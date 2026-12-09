@@ -1,0 +1,22 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="light_trail_mod"
+version="1.0.5"
+displayName="light_trail_mod"
+credits="哔哩哔哩玩了114514分钟mc"
+displayURL="https://space.bilibili.com/1015730693"
+authors="哔哩哔哩玩了114514分钟mc"
+
+[[dependencies.light_trail_mod]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1]"
+    ordering="NONE"
+    side="BOTH"
+
+
+
+
