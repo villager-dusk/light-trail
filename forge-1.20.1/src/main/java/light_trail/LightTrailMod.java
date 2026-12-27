@@ -1,7 +1,6 @@
 package light_trail;
 
 import light_trail.config.LightTrailModConfig;
-import light_trail.light.Register2;
 import light_trail.light.RegisterLightTrail;
 import net.minecraftforge.fml.ModLoadingContext;
 import net.minecraftforge.fml.loading.FMLPaths;
@@ -38,7 +37,6 @@ public class LightTrailMod {
 	public LightTrailMod() {
 		MinecraftForge.EVENT_BUS.register(this);
 		IEventBus bus = FMLJavaModLoadingContext.get().getModEventBus();
-		bus.addListener(Register2::onParticleRegistry);
 		//bus.addListener(LightTrailModConfig.Config);
 		RegisterLightTrail.PARTICLES.register(bus);
 	}
